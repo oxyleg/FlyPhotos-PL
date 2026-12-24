@@ -676,6 +676,17 @@ public sealed partial class PhotoDisplayWindow
         await _photoController.Fly(isPrev ? NavDirection.Prev : NavDirection.Next);
     }
 
+    // meow
+    private void LeftEdgeHitZone_PointerPressed(object sender, PointerRoutedEventArgs e)
+    {
+        ButtonBackNext_OnClick(EdgeButtonPrev, null);
+    }
+    
+    private void RightEdgeHitZone_PointerPressed(object sender, PointerRoutedEventArgs e)
+    {
+        ButtonBackNext_OnClick(EdgeButtonNext, null);
+    }
+
     /// <summary>Secondary instances hide the toolbar nav buttons, so they get no edge arrows either.</summary>
     private static bool EdgeNavArrowsWanted() =>
         AppConfig.Settings.ShowEdgeNavArrows && !AppConfig.Volatile.IsSecondaryInstance;
