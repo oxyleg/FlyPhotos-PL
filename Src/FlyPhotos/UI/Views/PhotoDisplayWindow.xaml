@@ -124,6 +124,19 @@
                     Foreground="White" />
             </StackPanel>
         </Border>
+        <!--  PL fix  -->
+        <Border x:Name="LeftEdgeHitZone"
+        HorizontalAlignment="Left"
+        VerticalAlignment="Stretch"
+        Width="24"
+        Background="Transparent"
+        PointerPressed="LeftEdgeHitZone_PointerPressed" />
+        <Border x:Name="RightEdgeHitZone"
+        HorizontalAlignment="Right"
+        VerticalAlignment="Stretch"
+        Width="24"
+        Background="Transparent"
+        PointerPressed="RightEdgeHitZone_PointerPressed" />
         <!--  Edge nav arrows (#243). Only the tile is hit-testable; EdgeNavArrowFader shows them and collapses them when the setting is off.  -->
         <RepeatButton
             x:Name="EdgeButtonPrev"
