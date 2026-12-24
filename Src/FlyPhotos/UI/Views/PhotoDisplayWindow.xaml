@@ -27,7 +27,7 @@
                     </ResourceDictionary>
                 </ResourceDictionary.ThemeDictionaries>
                 <Style x:Key="EdgeNavButtonStyle" TargetType="RepeatButton">
-                    <Setter Property="Margin" Value="12,0" />
+                    <Setter Property="Margin" Value="0,0" />
                     <Setter Property="Padding" Value="0" />
                     <Setter Property="VerticalAlignment" Value="Center" />
                     <Setter Property="Background" Value="Transparent" />
